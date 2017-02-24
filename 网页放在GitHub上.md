@@ -1,0 +1,1 @@
+首先在GitHub新建一个名为{username}.github.io的repository。用GitHub For Windows和本地文件同步。之后往{username}.github.io文件夹里面放你要的HTML文件。然后按publish过一会儿按Sync10分钟以内你的网页就会在:{username}.github.io/{foldername}/index.html出现了。
